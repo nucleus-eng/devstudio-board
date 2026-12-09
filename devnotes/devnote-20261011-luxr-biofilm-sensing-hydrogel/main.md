@@ -103,11 +103,11 @@ combined lysate and sensor construct.
 :width: 85%
 Fluorescence intensity over time for the LuxR-mNeonGreen plasmid in bulk
 lysate reactions with and without 10 µM HSL, and for the constitutive
-mNeonGreen plasmid. + 10 µM and − 10 µM HSL refer to the HSL sensing and
+mNeonGreen plasmid, N=3. + 10 µM and − 10 µM HSL refer to the HSL sensing and
 negative control conditions in {numref}`tbl-bulk-lysate-conditions`.
 :::
 
-## Result 2 — detecting purified HSL using lysate-based synthetic cells
+## Result 2 — Detecting purified HSL using lysate-based synthetic cells
 
 To demonstrate the ability of synthetic cells to detect HSL, lysate-based
 GUVs encapsulating the LuxR-mNeonGreen plasmid were resuspended in outer
@@ -195,8 +195,8 @@ experiment, covers the steps for embedding GUVs in 0.5% ULGA. In summary, 1
 wt% ULGA is heated above its gelling temperature and mixed thoroughly with
 resuspended GUVs at equal volumes, then added to a 384 well plate. Z-stack
 fluorescence microscopy is then used to assess fluorescence throughout the
-gel after 16 hours. After gelling, 10 µL of stock HSL is added to the top of
-the gel, corresponding to a final concentration of 100 µM; 10 µL of outer
+gel after 16 hours. After gelling, stock HSL is added to the top of
+the gel, corresponding to a final concentration of 100 µM; outer
 solution was added to the top of gels for experiments without HSL.
 
 :::{table} Gel conditions, synthetic cells, HSL. Triplicates for each experiment; empty ULGA gels included to account for light scattering from vesicles.
@@ -226,12 +226,6 @@ well, D10, has its own
 z = 50 of 101, GFP channel only, contrast windowed 4526 to 12204, center
 crop, about one field of view, for each well.
 :::
-
-The empty ULGA gels condition (D15, D16, D17) has no figure of its own, but
-each of its three wells has its own interactive viewer:
-[D15](./2026-10-07-interactive-viewer.md#d15-empty-ulga-gel),
-[D16](./2026-10-07-interactive-viewer.md#d16-empty-ulga-gel),
-[D17](./2026-10-07-interactive-viewer.md#d17-empty-ulga-gel).
 
 ## Result 3 — detecting bacterially produced HSL in solution
 
@@ -361,13 +355,13 @@ Prepare the inner solution using the table below.
 :align: center
 
 | Component | Volume (µL) |
-| --- | --- |
+| --------------------------- | --- |
 | DNA | X (40 ng/µL final concentration) |
 | Amino acids | 2.5 |
 | S30 Premix | 10 |
 | S30 Extract | 7.5 |
 | Murine RNase Inhibitor | 1.25 |
-| Sucrose (3 M) | 2.5 |
+| Sucrose (1.82 M - 1.02g added to 1ml MQ water) | 2.5 |
 | Nuclease free water | 1.25 − X |
 | Total | 25 |
 :::
@@ -376,14 +370,13 @@ Prepare the outer solution with the concentrations in the table below.
 
 :::{table} Outer solution, 5 mL.
 :label: tbl-outer-solution
-:align: center
 
-| Sample | Stock concentration (M) | Volume added (mL) | Final concentration in outer solution (mM) |
-| --- | --- | --- | --- |
-| Potassium Glutamate | 1 | 2.89 | 578 |
-| HEPES | 0.5 | 0.72 | 72 |
-| Glucose | 1.8 | 0.83 | 299 |
-| MQ water | N/A | 0.56 | N/A |
+| Sample              | Stock concentration (M)              | Volume added (mL) | Final concentration in outer solution (mM) |
+| ------------------- | ------------------------------------ | ----------------- | ------------------------------------------ |
+| Potassium Glutamate | 0.92 (2.03g added to 10ml MQ water)  | 2.89              | 533                                        |
+| HEPES               | 0.46 (1.19g added to 10ml MQ water)  | 0.72              | 66                                         |
+| Glucose             | 1.50  (3.24g added to 10ml MQ water) | 0.83              | 250                                        |
+| MQ water            | N/A                                  | 0.56              | N/A                                        |
 :::
 
 Label two microcentrifuge tubes "inner" and "outer". Pipette 300 µL outer
@@ -401,8 +394,8 @@ Make a 1% ULGA stock, with ULGA dissolved in the outer solution from
 {numref}`tbl-outer-solution`. Heat in a microwave or on a hot plate until the
 solution is bubbling. Allow it to cool to a temperature that can be held by
 hand, and before it gels, pipette 25 µL of GUVs and 25 µL of ULGA into a 384
-well plate and mix. Place on ice or in a fridge for 10 minutes. Add 10 µL of
-600 µM AHL, giving a final gel concentration of 100 µM, and incubate at 37 °C
+well plate and mix. Place on ice or in a fridge for 10 minutes. Add HSL dissolved in
+outer solution on top to give a final gel concentration of 100 µM, and incubate at 37 °C
 in a plate reader or microscope overnight.
 
 ## Supernatant preparation
