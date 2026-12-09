@@ -19,14 +19,14 @@ cells. A mixture of fluorescence microscopy, Z-stack fluorescence microscopy
 and fluorescence well plate assays were used to verify HSL induced cell-free
 protein expression in bulk lysate and vesicles.
 
-:::{figure} ./general/overview.png
+:::{figure} ./general/overview.jpg
 :label: fig-overview-schematic
 :align: center
 :width: 90%
-Bacterial supernatant carrying 3-oxo-C6-HSL diffuses into the LuxR-mNeonGreen
-GUV hydrogel. Inside one GUV, constitutively expressed LuxR binds 3-oxo-C6-HSL
-and activates pLux, driving mNeonGreen expression. The inset shows the
-phospholipid bilayer HSL crosses to enter the GUV.
+3-oxo-C6-HSL added on top of the LuxR-mNeonGreen GUV hydrogel diffuses into the
+gel. Inside one GUV, constitutively expressed LuxR binds 3-oxo-C6-HSL and
+activates pLux, driving mNeonGreen expression. The inset shows the
+phospholipid bilayer the HSL crosses to enter the GUV.
 :::
 
 # Constructs
