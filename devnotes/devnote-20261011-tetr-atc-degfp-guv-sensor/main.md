@@ -514,12 +514,15 @@ not inhibiting the reaction. All conditions plateaued by ~3 h.
 **Encapsulated.** GUVs were imaged over 4 h in two formats: embedded in PEG-NB
 hydrogel and free in solution, each in duplicate wells. The in-gel images are
 dominated by scattering background and are not interpretable for expression,
-so they are left out of Figure 3 below. The in-solution samples show the
-expected behavior — no-DNA vesicles stayed dark throughout, unrepressed
-vesicles became strongly fluorescent, the 0 µM aTc condition remained
-repressed, and lumen deGFP increased with aTc concentration. The full plate,
-every well and both replicates, stays available as a pannable, zoomable
-viewer on [Interactive viewer](./viewers.md).
+so they are left out of {ref}`fig-3-guv-endpoint` below. The in-solution
+samples show the expected behavior. No-DNA vesicles stayed dark throughout.
+Unrepressed vesicles became strongly fluorescent. The 0 µM aTc condition
+remained repressed, and lumen deGFP increased with aTc concentration. This
+trend is clearest in the quantitative analysis of {ref}`fig-4-lumen-degfp`,
+and clearer still once background-subtracted in
+{ref}`fig-5-background-subtracted`. It is not obvious by eye alone. The full
+plate, every well and both replicates, stays available as a pannable,
+zoomable viewer on [Interactive viewer](./viewers.md).
 
 :::{figure} ./figures/fig3-guv-endpoint.png
 :label: fig-3-guv-endpoint
