@@ -520,9 +520,8 @@ Unrepressed vesicles became strongly fluorescent. The 0 µM aTc condition
 remained repressed, and lumen deGFP increased with aTc concentration. This
 trend is clearest in the quantitative analysis of {ref}`fig-4-lumen-degfp`,
 and clearer still once background-subtracted in
-{ref}`fig-5-background-subtracted`. It is not obvious by eye alone. The full
-dataset is available as a pannable, zoomable viewer in the [Interactive
-viewer](./viewers.md).
+{ref}`fig-5-background-subtracted`. The full dataset is available as a
+pannable, zoomable viewer in the [Interactive viewer](./viewers.md).
 
 :::{figure} ./figures/fig3-guv-endpoint.png
 :label: fig-3-guv-endpoint
