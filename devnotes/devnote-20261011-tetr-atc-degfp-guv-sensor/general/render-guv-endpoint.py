@@ -54,10 +54,11 @@ Figure 3 (devnote review, 2026-12-13), not chosen freely:
    of view; the reviewer asked to zoom in tighter so individual vesicles
    are easier to see, at the cost of departing from that convention.
 
-Writes one PNG per panel to figures/endpoint-<well>.png and the full montage
-to figures/fig3-guv-endpoint.png. Run from the DevNote directory:
+Writes the full montage to figures/fig3-guv-endpoint.png. Individual panels
+are not written to disk, since this script reproduces them exactly given the
+same source store. Run from the DevNote directory:
 
-    python3 general/render-guv-timeseries.py
+    python3 general/render-guv-endpoint.py
 
 Requires: zarr>=3, numpy, pillow.
 """
@@ -165,8 +166,6 @@ def main():
                       label, fill=(255, 255, 255), font=f)
 
         panels[(condition, dose)] = img
-        out_path = f'{OUTDIR}/endpoint-{row.lower()}{col}.png'
-        img.save(out_path)
 
     # stitch into one grid: row-label column on the left, dose headers on top
     n_rows, n_cols = len(CONDITIONS), len(DOSES)
