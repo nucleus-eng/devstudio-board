@@ -38,6 +38,7 @@ project:
     - file: main.md
     - file: experiments/MK-20260928-platereader.ipynb
     - file: experiments/MK-20260928-microscopy.ipynb
+    - file: viewers.md
   plugins:
     - ../../plugins/seqviz/seqviz.mjs
   resources:

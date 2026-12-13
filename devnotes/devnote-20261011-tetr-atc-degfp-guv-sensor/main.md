@@ -512,26 +512,29 @@ not inhibiting the reaction. All conditions plateaued by ~3 h.
 :::
 
 **Encapsulated.** GUVs were imaged over 4 h in two formats: embedded in PEG-NB
-hydrogel (left two columns) and free in solution (right two columns,
-duplicate). The in-gel images are dominated by scattering background and are
-not interpretable for expression. The in-solution samples show the expected
-behavior — no-DNA vesicles stayed dark throughout, unrepressed vesicles became
-strongly fluorescent, the 0 µM aTc condition remained repressed, and lumen
-deGFP increased with aTc concentration.
+hydrogel and free in solution, each in duplicate wells. The in-gel images are
+dominated by scattering background and are not interpretable for expression,
+so they are left out of {ref}`fig-3-guv-endpoint` below. The in-solution
+samples show the expected behavior. No-DNA vesicles stayed dark throughout.
+Unrepressed vesicles became strongly fluorescent. The 0 µM aTc condition
+remained repressed, and lumen deGFP increased with aTc concentration. This
+trend is clearest in the quantitative analysis of {ref}`fig-4-lumen-degfp`,
+and clearer still once background-subtracted in
+{ref}`fig-5-background-subtracted`. The full dataset is available as a
+pannable, zoomable viewer in the [Interactive viewer](./viewers.md).
 
-:::{anywidget} ../../plugins/vizarr/vizarr-viewer.mjs
-:class: w-full
-
-{
-    "source": "https://data.nucleus.engineering/microscopy/nucleus-bnext-01/deGFP-GUV-PegNB-Soln_2026-09-28_17-44-06.899443.zarr",
-    "height": "600px",
-    "menuOpen": true
-}
+:::{figure} ./figures/fig3-guv-endpoint.png
+:label: fig-3-guv-endpoint
+:align: center
+:width: 100%
+In-solution GUVs at the 4 h endpoint, one representative well per condition
+and aTc dose. The time course for every condition is in
+{ref}`fig-4-lumen-degfp` and {ref}`fig-5-background-subtracted`. Membrane
+labeled with Cy5.5-PE (magenta). deGFP is in the GFP channel (green). Both
+channels share one fixed contrast window across every panel, so brightness
+is directly comparable panel to panel. The scale bar is the same for every
+panel. The full dataset can be viewed on [Interactive viewer](./viewers.md).
 :::
-
-*Figure 3.* Images of GUVs over 4 h. Membrane labeled with Cy5.5-PE; deGFP in
-the GFP channel. Left two columns, GUVs in PEG-NB hydrogel; right two columns,
-duplicate samples in solution.
 
 :::{figure} #mk-20260928-uscope
 :label: fig-4-lumen-degfp
