@@ -36,9 +36,9 @@ project:
       filename: devnote-20261011-tetr-atc-degfp-guv-sensor.zip
   toc:
     - file: main.md
-    - file: viewers.md
     - file: experiments/MK-20260928-platereader.ipynb
     - file: experiments/MK-20260928-microscopy.ipynb
+    - file: viewers.md
   plugins:
     - ../../plugins/seqviz/seqviz.mjs
   resources:

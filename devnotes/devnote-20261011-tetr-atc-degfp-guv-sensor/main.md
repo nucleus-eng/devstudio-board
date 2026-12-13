@@ -525,15 +525,13 @@ viewer on [Interactive viewer](./viewers.md).
 :label: fig-3-guv-endpoint
 :align: center
 :width: 100%
-*Figure 3.* In-solution GUVs at the 4 h endpoint, one representative well per
-condition and aTc dose (the better-looking of the two duplicate wells by eye;
-No DNA is omitted, since it stayed dark at every dose). The time course for
-every condition is in Figures 4-5 below. Membrane labeled with Cy5.5-PE
-(magenta); deGFP in the GFP channel (green). Both channels share one fixed
-contrast window across every panel, so brightness is directly comparable
-panel to panel. Scale bar, lower right of each panel in the leftmost column.
-Every well, both replicates, every timepoint and the gel-embedded format are
-on [Interactive viewer](./viewers.md).
+In-solution GUVs at the 4 h endpoint, one representative well per condition
+and aTc dose. The time course for every condition is in
+{ref}`fig-4-lumen-degfp` and {ref}`fig-5-background-subtracted`. Membrane
+labeled with Cy5.5-PE (magenta). deGFP is in the GFP channel (green). Both
+channels share one fixed contrast window across every panel, so brightness
+is directly comparable panel to panel. The scale bar is the same for every
+panel. The full dataset can be viewed on [Interactive viewer](./viewers.md).
 :::
 
 :::{figure} #mk-20260928-uscope
