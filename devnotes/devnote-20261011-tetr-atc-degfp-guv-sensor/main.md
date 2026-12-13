@@ -512,26 +512,29 @@ not inhibiting the reaction. All conditions plateaued by ~3 h.
 :::
 
 **Encapsulated.** GUVs were imaged over 4 h in two formats: embedded in PEG-NB
-hydrogel (left two columns) and free in solution (right two columns,
-duplicate). The in-gel images are dominated by scattering background and are
-not interpretable for expression. The in-solution samples show the expected
-behavior — no-DNA vesicles stayed dark throughout, unrepressed vesicles became
-strongly fluorescent, the 0 µM aTc condition remained repressed, and lumen
-deGFP increased with aTc concentration.
+hydrogel and free in solution, each in duplicate wells. The in-gel images are
+dominated by scattering background and are not interpretable for expression,
+so they are left out of Figure 3 below. The in-solution samples show the
+expected behavior — no-DNA vesicles stayed dark throughout, unrepressed
+vesicles became strongly fluorescent, the 0 µM aTc condition remained
+repressed, and lumen deGFP increased with aTc concentration. The full plate,
+every well and both replicates, stays available as a pannable, zoomable
+viewer on [Interactive viewer](./viewers.md).
 
-:::{anywidget} ../../plugins/vizarr/vizarr-viewer.mjs
-:class: w-full
-
-{
-    "source": "https://data.nucleus.engineering/microscopy/nucleus-bnext-01/deGFP-GUV-PegNB-Soln_2026-09-28_17-44-06.899443.zarr",
-    "height": "600px",
-    "menuOpen": true
-}
+:::{figure} ./figures/fig3-guv-endpoint.png
+:label: fig-3-guv-endpoint
+:align: center
+:width: 100%
+*Figure 3.* In-solution GUVs at the 4 h endpoint, one representative well per
+condition and aTc dose (the better-looking of the two duplicate wells by eye;
+No DNA is omitted, since it stayed dark at every dose). The time course for
+every condition is in Figures 4-5 below. Membrane labeled with Cy5.5-PE
+(magenta); deGFP in the GFP channel (green). Both channels share one fixed
+contrast window across every panel, so brightness is directly comparable
+panel to panel. Scale bar, lower right of each panel in the leftmost column.
+Every well, both replicates, every timepoint and the gel-embedded format are
+on [Interactive viewer](./viewers.md).
 :::
-
-*Figure 3.* Images of GUVs over 4 h. Membrane labeled with Cy5.5-PE; deGFP in
-the GFP channel. Left two columns, GUVs in PEG-NB hydrogel; right two columns,
-duplicate samples in solution.
 
 :::{figure} #mk-20260928-uscope
 :label: fig-4-lumen-degfp

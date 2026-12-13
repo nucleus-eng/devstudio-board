@@ -1,0 +1,54 @@
+{
+ "store": "https://data.nucleus.engineering/microscopy/nucleus-bnext-01/deGFP-GUV-PegNB-Soln_2026-09-28_17-44-06.899443.zarr",
+ "level": "s1",
+ "um_per_px": 0.376,
+ "crop_fraction_linear": 0.16666666666666666,
+ "window_pooled_percentiles": [
+  1.0,
+  99.5
+ ],
+ "gfp_window": [
+  1312.0,
+  29483.0
+ ],
+ "membrane_window": [
+  11936.0,
+  65534.0
+ ],
+ "bar_um": 100,
+ "timepoint": 4,
+ "wells": {
+  "Unrepressed | 0 uM aTc": {
+   "row": "G",
+   "column": "6"
+  },
+  "Unrepressed | 0.25 uM aTc": {
+   "row": "H",
+   "column": "6"
+  },
+  "Unrepressed | 0.5 uM aTc": {
+   "row": "I",
+   "column": "5"
+  },
+  "Unrepressed | 1 uM aTc": {
+   "row": "J",
+   "column": "5"
+  },
+  "1000 nM TetR | 0 uM aTc": {
+   "row": "K",
+   "column": "5"
+  },
+  "1000 nM TetR | 0.25 uM aTc": {
+   "row": "L",
+   "column": "6"
+  },
+  "1000 nM TetR | 0.5 uM aTc": {
+   "row": "M",
+   "column": "6"
+  },
+  "1000 nM TetR | 1 uM aTc": {
+   "row": "N",
+   "column": "5"
+  }
+ }
+}
