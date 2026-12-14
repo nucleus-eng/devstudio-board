@@ -5,29 +5,7 @@ thumbnail: ./figures/fov-c4.png
 
 # Overview
 
-We present a synthetic-cell based hydrogel device which can sense bacterial
-contamination through quorum sensor induced cell-free protein expression.
-POPC GUVs encapsulating the *E. coli* S30 lysate and the LuxR-mNeonGreen
-plasmid become fluorescent in the presence of purified 3-oxo-C6-HSL quorum
-sensing molecule, verified using fluorescence microscopy. Additionally, GUVs
-embedded within ultra low gelling agarose still sense and respond to the HSL,
-offering a material with improved structural and mechanical properties.
-Finally, the LuxI plasmid, which encodes for bacterial production of
-3-oxo-C6-HSL, was transformed into *E. coli*, with supernatant derived from
-overnight cultures used to induce protein expression within the synthetic
-cells. A mixture of fluorescence microscopy, Z-stack fluorescence microscopy
-and fluorescence well plate assays were used to verify HSL induced cell-free
-protein expression in bulk lysate and vesicles.
-
-:::{figure} ./general/overview.jpg
-:label: fig-overview-schematic
-:align: center
-:width: 90%
-3-oxo-C6-HSL added on top of the LuxR-mNeonGreen GUV hydrogel diffuses into the
-gel. Inside one GUV, constitutively expressed LuxR binds 3-oxo-C6-HSL and
-activates pLux, driving mNeonGreen expression. The inset shows the
-phospholipid bilayer the HSL crosses to enter the GUV.
-:::
+We present lysate-based synthetic cells which can sense bacterial contamination through quorum sensor induced cell-free protein expression. POPC GUVs encapsulating the *E. coli* S30 lysate and the LuxR-mNeonGreen plasmid become fluorescent in the presence of purified 3-oxo-C6-HSL quorum sensing molecule, verified using fluorescence microscopy.  Additionally, the LuxI plasmid, which encodes for bacterial production of 3-oxo-C6-HSL, was transformed into *E. coli*, with supernatant derived from overnight cultures used to induce protein expression within the synthetic cells. A mixture of fluorescence microscopy and fluorescence well plate assays were used to verify HSL induced cell-free protein expression in bulk lysate and vesicles.
 
 # Constructs
 
@@ -60,10 +38,14 @@ phospholipid bilayer the HSL crosses to enter the GUV.
 
 # Results
 
+:::{note}
+These results are from the 3-week DevStudio 2026 workshop with preliminary GUV protocols used which need to be repeated for protocol validation.
+:::
+
 ## Result 1 — LuxR-mNeonGreen sensor plasmid in bulk lysate
 
 To verify whether *E. coli* lysate and the LuxR-mNeonGreen plasmid can detect
-3-oxo-C6-HSL in bulk, a 12.5 µL bulk lysate fluorescence assay was conducted
+3-oxo-C6-HSL in bulk, a bulk lysate fluorescence assay was conducted
 in 384 well plates. The LuxR-mNeonGreen plasmid constitutively expresses the
 LuxR transcription factor in *E. coli* lysate, which is activated by the HSL
 signal. Upon activation, LuxR dimerizes, enabling it to bind to the Lux box
@@ -112,11 +94,7 @@ negative control conditions in {numref}`tbl-bulk-lysate-conditions`.
 To demonstrate the ability of synthetic cells to detect HSL, lysate-based
 GUVs encapsulating the LuxR-mNeonGreen plasmid were resuspended in outer
 solution containing HSL and visualized by brightfield and fluorescence
-microscopy over time. Additionally, to improve vesicle stability and
-robustness, the synthetic cells were embedded in 1 wt% (w/v) ultra-low
-gelling temperature agarose (ULGA), with purified HSL added to the top of the
-gel to induce mNeonGreen expression. Time point and Z-stack fluorescence
-microscopy were used throughout this section.
+microscopy over time.&#x20;
 
 3-oxo-C6-HSL has been shown elsewhere to passively diffuse across artificial
 lipid bilayer membranes and induce protein expression in *E. coli*
@@ -126,8 +104,6 @@ It would therefore be expected that HSL can permeate the GUV lipid membrane
 into the synthetic cell. As HSL is non-fluorescent, this could not be
 verified directly; it is instead verified indirectly through LuxR-induced
 expression of a fluorescent protein.
-
-### Detecting purified HSL using lysate-based synthetic cells in solution
 
 Three experimental conditions were used for HSL sensing synthetic cells in
 solution, shown in {numref}`tbl-solution-conditions`. Methods for
@@ -179,55 +155,7 @@ mNeonGreen expression. Future work for this section will focus on reducing
 the HSL concentration to quantify the limit of detection of the system within
 synthetic cells.
 
-### Detecting purified HSL using lysate-based synthetic cells in gels
-
-Embedding synthetic cells within hydrogels allows a medium to distribute the
-vesicle population evenly throughout the material, and lets it be placed on
-solid surfaces for potential biosensing applications. Additionally, gel
-materials offer mechanical support and should lead to increased stability of
-GUVs compared with solution, with greater robustness broadening the scope for
-potential applications. Throughout this section, HSL sensing GUVs are
-embedded within 0.5% ULGA, following the same lysate-based GUV protocol as
-the solution subsection above.
-
-{numref}`sec-methods`, under GUV embedding in gels for synthetic AHL
-experiment, covers the steps for embedding GUVs in 0.5% ULGA. In summary, 1
-wt% ULGA is heated above its gelling temperature and mixed thoroughly with
-resuspended GUVs at equal volumes, then added to a 384 well plate. Z-stack
-fluorescence microscopy is then used to assess fluorescence throughout the
-gel after 16 hours. After gelling, stock HSL is added to the top of
-the gel, corresponding to a final concentration of 100 µM; outer
-solution was added to the top of gels for experiments without HSL.
-
-:::{table} Gel conditions, synthetic cells, HSL. Triplicates for each experiment; empty ULGA gels included to account for light scattering from vesicles.
-:label: tbl-gel-conditions
-:align: center
-
-| Condition | Plasmid | Well |
-| --- | --- | --- |
-| HSL sensing gels | LuxR-mNeonGreen | D6, D7, D8 |
-| Negative control gels | LuxR-mNeonGreen | D3, D4, D5 |
-| Constitutive control gels | Constitutive mNeonGreen | D9, D10, D11 |
-| Empty ULGA gels | N/A | D15, D16, D17 |
-:::
-
-:::{figure} ./figures/gel-wells.png
-:label: fig-gel-wells
-:align: center
-Left to right: D6 (HSL sensing gels, LuxR-mNeonGreen, +100 µM AHL; the
-triplicate well, D7, has its own
-[interactive viewer](./2026-10-07-interactive-viewer.md#d7-hsl-sensing-gels)),
-D5 (negative control gels, LuxR-mNeonGreen, no AHL; the triplicate well, D4,
-has its own
-[interactive viewer](./2026-10-07-interactive-viewer.md#d4-negative-control-gels)),
-D11 (constitutive control gels, Constitutive mNeonGreen; the triplicate
-well, D10, has its own
-[interactive viewer](./2026-10-07-interactive-viewer.md#d10-constitutive-control-gels)).
-z = 50 of 101, GFP channel only, contrast windowed 4526 to 12204, center
-crop, about one field of view, for each well.
-:::
-
-## Result 3 — detecting bacterially produced HSL in solution
+## Result 3 — Detecting bacterially produced HSL with lysate-based synthetic cells
 
 To model bacterial sensing using GUVs, the LuxI plasmid was transformed into
 NEB5α *E. coli* (NEB5α w/ LuxI) to encode production of 3-oxo-C6-HSL, the
@@ -348,6 +276,10 @@ Create lipid thin films in a glass vial using 160 µL of 25 mg/mL POPC
 chloroform stock and dry under nitrogen gas. Place the films in a vacuum
 desiccator overnight. Add 1 mL of mineral oil to each film.
 
+:::{note}
+The stock concentrations (sucrose, potassium glutamate, HEPES and glucose) here are back-calculations from stock powder masses added to exact water volumes. HEPES pH was not adjusted.
+:::
+
 Prepare the inner solution using the table below.
 
 :::{table} Inner solution (lysate), 25 µL.
@@ -388,20 +320,10 @@ aqueous-oil interface. Centrifuge at 9000 ×g for 15 minutes. Clear the oil
 layer and the old outer solution. Resuspend the pellet with 100 µL outer
 solution. Incubate overnight at 37 °C in a plate reader or microscope.
 
-## GUV embedding in gels for synthetic AHL experiment
-
-Make a 1% ULGA stock, with ULGA dissolved in the outer solution from
-{numref}`tbl-outer-solution`. Heat in a microwave or on a hot plate until the
-solution is bubbling. Allow it to cool to a temperature that can be held by
-hand, and before it gels, pipette 25 µL of GUVs and 25 µL of ULGA into a 384
-well plate and mix. Place on ice or in a fridge for 10 minutes. Add HSL dissolved in
-outer solution on top to give a final gel concentration of 100 µM, and incubate at 37 °C
-in a plate reader or microscope overnight.
-
 ## Supernatant preparation
 
-Inoculate 5 mL LB (ampicillin) with the NEB5α strain carrying the LuxI
-producing plasmid. Incubate overnight at 37 °C. Centrifuge for 15 minutes.
+Inoculate 5 mL LB with the NEB5α strain carrying the LuxI
+producing plasmid (ampicillin resistant). Incubate overnight at 37 °C. Centrifuge for 15 minutes.
 Pipette the supernatant into a separate tube. Sterile filter the supernatant
 with a 0.22 µm filter. Store at −20 °C until use.
 
@@ -412,15 +334,13 @@ with a 0.22 µm filter. Store at −20 °C until use.
 2. The same system can be successfully encapsulated in synthetic cells, which
    is activated with 10 µM purified HSL in solution and this activation is visible using
    fluorescence microscopy.
-3. Lysate-containing synthetic cells encapsulated within ULGA hydrogels can
-   sense 100 µM HSL added to the top of the gels.
-4. Bacterial supernatant collected from *E. coli* containing the LuxI
+3. Bacterial supernatant collected from *E. coli* containing the LuxI
    plasmid induced GFP expression in lysate GUVs in solution containing the
    LuxR-mNeonGreen plasmid.
 
 # What's next
 
-1. Test bacterial supernatant with lysate GUVs embedded in agarose hydrogel.
+1. Test bacterial supernatant and purified HSL with lysate GUVs embedded in agarose hydrogel.
 2. Test orthogonal sensing with 3-oxo-C6-HSL and 3-oxo-C12-HSL quorum sensors
    using LuxR and LasR to regulate transcriptional regulation.
 3. Investigate whether the LuxR system can be used for visible colorimetric

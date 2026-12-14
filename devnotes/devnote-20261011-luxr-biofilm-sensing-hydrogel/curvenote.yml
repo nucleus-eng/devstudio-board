@@ -9,10 +9,7 @@ project:
   # Description restates the Doc's own overview paragraph as of 2026-10-12.
   # Not re-derived from the new title, which this description predates.
   description: >
-    A synthetic-cell hydrogel that senses bacterial contamination through
-    quorum-sensing-induced cell-free protein expression: POPC GUVs carrying
-    LuxR-mNeonGreen lysate, embedded in agarose, fluorescing in response to
-    3-oxo-C6-HSL from purified standard or bacterial supernatant.
+    A synthetic-cell hydrogel that senses bacterial contamination through quorum-sensing-induced cell-free protein expression: POPC GUVs carrying LuxR-mNeonGreen lysate, embedded in agarose, fluorescing in response to 3-oxo-C6-HSL from purified standard or bacterial supernatant.
   # Author list supplied by Anton, 2026-10-12, replacing the two-author list
   # Anton supplied on 2026-10-05. No Authors table exists in any source.
   # REVIEW: affiliations are read off each author's email domain, not stated
@@ -92,7 +89,6 @@ project:
   toc:
     - file: main.md
     - file: 2026-10-08-interactive-viewer.md
-    - file: 2026-10-07-interactive-viewer.md
   resources:
     - banner-devcells.webp
     - experiments/**
