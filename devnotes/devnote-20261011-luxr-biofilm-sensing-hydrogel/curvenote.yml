@@ -5,7 +5,9 @@ project:
   # Biofilm-Sensing GUV Hydrogel" (itself taken from the "Draft devnote" Doc,
   # 1TTuVHZ0Usc0HCjXA6OAVhx5ZKViIi1gN1NrQUtLWx1E, on 2026-10-11). No source Doc
   # carries this new title; it did not come from the Doc this time.
-  title: 'Bacterial Sensing in Hydrogel Embedded Synthetic Cells using LuxR Dependent Transcriptional Regulation'
+  # Changed on 2026-12-15 at Julia Purrinos de Oliveira's request, which she
+  # sent by Slack because Curvenote Studio would not let her edit the title.
+  title: 'Bacterial Sensing in Synthetic Cells Using LuxR Dependent Transcriptional Regulation'
   # Description restates the Doc's own overview paragraph as of 2026-10-12.
   # Not re-derived from the new title, which this description predates.
   description: >

@@ -1,5 +1,5 @@
 ---
-title: 'Bacterial Sensing in Hydrogel Embedded Synthetic Cells using LuxR Dependent Transcriptional Regulation'
+title: 'Bacterial Sensing in Synthetic Cells Using LuxR Dependent Transcriptional Regulation'
 thumbnail: ./figures/fov-c4.png
 ---
 
