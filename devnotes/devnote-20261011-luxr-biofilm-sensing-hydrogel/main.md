@@ -274,10 +274,10 @@ reader at 37 °C for 4 hours.
 
 Create lipid thin films in a glass vial using 160 µL of 25 mg/mL POPC
 chloroform stock and dry under nitrogen gas. Place the films in a vacuum
-desiccator overnight. Add 1 mL of mineral oil to each film.
+desiccator overnight. Add 1 mL of mineral oil to each film, vortex for 1 minute and then sonicate in bath sonicator for 30 minutes.
 
 :::{note}
-The stock concentrations (sucrose, potassium glutamate, HEPES and glucose) here are back-calculations from stock powder masses added to exact water volumes. HEPES pH was not adjusted.
+The stock concentrations (sucrose, potassium glutamate, HEPES and glucose) here are back-calculations from stock powder masses added to exact water volumes instead of dissolving up to a final volume. Original mass calculations were for 3M sucrose, 1M potassium glutamate, 0.5M HEPES and 1.8M glucose and the back-calculations here are to better reflect the concentrations used. HEPES pH was not adjusted.&#x20;
 :::
 
 Prepare the inner solution using the table below.
@@ -287,13 +287,13 @@ Prepare the inner solution using the table below.
 :align: center
 
 | Component | Volume (µL) |
-| --------------------------- | --- |
+| ------------------------------- | --- |
 | DNA | X (40 ng/µL final concentration) |
 | Amino acids | 2.5 |
 | S30 Premix | 10 |
 | S30 Extract | 7.5 |
 | Murine RNase Inhibitor | 1.25 |
-| Sucrose (1.82 M - 1.02g added to 1ml MQ water) | 2.5 |
+| Sucrose (1.8 M - e.g. 1.03g added to 1ml MQ water) | 2.5 |
 | Nuclease free water | 1.25 − X |
 | Total | 25 |
 :::
@@ -303,27 +303,27 @@ Prepare the outer solution with the concentrations in the table below.
 :::{table} Outer solution, 5 mL.
 :label: tbl-outer-solution
 
-| Sample              | Stock concentration (M)              | Volume added (mL) | Final concentration in outer solution (mM) |
-| ------------------- | ------------------------------------ | ----------------- | ------------------------------------------ |
-| Potassium Glutamate | 0.92 (2.03g added to 10ml MQ water)  | 2.89              | 533                                        |
-| HEPES               | 0.46 (1.19g added to 10ml MQ water)  | 0.72              | 66                                         |
-| Glucose             | 1.50  (3.24g added to 10ml MQ water) | 0.83              | 250                                        |
-| MQ water            | N/A                                  | 0.56              | N/A                                        |
+| Sample              | Stock concentration (M)                  | Volume added (mL) | Final concentration in outer solution (mM) |
+| ------------------- | ---------------------------------------- | ----------------- | ------------------------------------------ |
+| Potassium Glutamate | 0.9 (e.g. 1.02g added to 5ml MQ water)   | 2.89              | 533                                        |
+| HEPES               | 0.46 (e.g. 0.596g added to 5ml MQ water) | 0.72              | 66                                         |
+| Glucose             | 1.5  (e.g. 1.62g added to 5ml MQ water)  | 0.83              | 250                                        |
+| MQ water            | N/A                                      | 0.56              | N/A                                        |
 :::
 
 Label two microcentrifuge tubes "inner" and "outer". Pipette 300 µL outer
 solution into the outer tube and 200 µL lipid-in-oil into the inner tube. Add
 20 µL of lysate solution to the lipid-in-oil and emulsify 20 to 25 times using
 a P1000 pipette. Immediately layer the emulsion onto the outer solution and
-let it sit at room temperature for 5 minutes, to let the monolayer form at the
-aqueous-oil interface. Centrifuge at 9000 ×g for 15 minutes. Clear the oil
-layer and the old outer solution. Resuspend the pellet with 100 µL outer
-solution. Incubate overnight at 37 °C in a plate reader or microscope.
+let it sit at room temperature for at least 2 minutes, to let the monolayer form at the
+aqueous-oil interface. Centrifuge at 9000 ×g for 20 minutes. Clear the oil
+layer and the old outer solution. Resuspend the GUV pellet with outer
+solution (50uL for purified HSL experiment and 100uL for bacterial supernatant experiment). Incubate overnight at 37 °C in a plate reader or microscope.
 
 ## Supernatant preparation
 
-Inoculate 5 mL LB with the NEB5α strain carrying the LuxI
-producing plasmid (ampicillin resistant). Incubate overnight at 37 °C. Centrifuge for 15 minutes.
+Inoculate 5 mL LB (carbenicillin added) with the NEB5α strain carrying the LuxI
+producing plasmid. Incubate overnight at 37 °C. Centrifuge for 10-15 minutes to form bacterial pellet.
 Pipette the supernatant into a separate tube. Sterile filter the supernatant
 with a 0.22 µm filter. Store at −20 °C until use.
 
