@@ -4,7 +4,7 @@
 > The DevStudio 2026 DevNotes have moved to
 > [`nucleus-eng/nucleus-devnote-archive-1`](https://github.com/nucleus-eng/nucleus-devnote-archive-1/tree/main/devnotes)
 > (folders starting `devnote-2026`). Make changes and open issues there, not here.
-> The copies here are kept for history only and are not submitted to Curvenote.
+> The copies here are kept for history only and are not pushed into the submission workflow.
 
 A local status board for the DevStudio pipeline, and the DevNote archive it
 writes to. Clone this repo, run the board, and it reads Google Drive
